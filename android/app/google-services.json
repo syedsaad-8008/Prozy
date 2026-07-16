@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "431772014592",
+    "firebase_url": "https://prozy-831c5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "prozy-831c5",
+    "storage_bucket": "prozy-831c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431772014592:android:fe3a30240378116a77e0e5",
+        "android_client_info": {
+          "package_name": "com.prozy.prozy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU-Stq3l7QpZglp6_Jx5Odf6-pTl5u8RA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
